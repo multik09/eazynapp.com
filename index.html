@@ -390,7 +390,7 @@ footer .bot{grid-column:1/-1;margin-top:64px;padding-top:24px;border-top:1px sol
     <div class="wrap grid">
       <div class="head rv"><h2>Real numbers, no fluff</h2><p>Counted from our store and analytics data, nothing rounded up.</p></div>
       <div class="nums" id="nums"></div>
-      <p class="note">Eazy Video installs as of 21 December 2026, Eazy Planner installs as of 16 December 2026.</p>
+      <p class="note">Eazy Video installs as of 21 December 2026.</p>
     </div>
   </section>
 
@@ -559,7 +559,7 @@ const WHO = [
 
 const N = [
   {v:2575, k:'Eazy Video installs', s:'Since public launch on 27 Sep 2026'},
-  {v:66, k:'Eazy Planner installs', s:'Since launch on 11 Nov 2026'},
+  {v:2025, raw:1, k:'Founded in London', s:'EAZY N APP LTD, company no. 16592788'},
   {v:4, k:'Apps and games', s:'2 on the App Store, 1 coming soon, 1 in Telegram'},
   {v:15, k:'Years in IT', s:'6 of them in game dev'}
 ];
@@ -575,7 +575,7 @@ $('#rows').innerHTML = [P.slice(0,2),P.slice(2)].map(r=>`<div class="row rv">${r
 
 $('#svc').innerHTML = S.map((s,i)=>`<button class="sv rv" type="button" data-i="${i}"><span class="n">${ICON[s.i]}</span><span class="plus"><svg width="12" height="12" viewBox="0 0 12 12"><path d="M6 1v10M1 6h10" stroke="currentColor" stroke-width="2"/></svg></span><h3>${esc(s.t)}</h3><p>${esc(s.d)}</p></button>`).join('');
 $('#who').innerHTML = WHO.map(([b,t])=>`<li><b>${esc(b)}</b><span>${esc(t)}</span></li>`).join('');
-$('#nums').innerHTML = N.map(n=>`<div class="num rv${n.todo?' todo':''}"><span class="v" data-v="${n.v??''}" data-pre="${n.pre||''}" data-post="${n.post||''}">${n.todo?'TBA':(n.pre||'')+fmt(n.v)+(n.post||'')}</span><span class="k">${esc(n.k)}</span><span class="s">${esc(n.s)}</span></div>`).join('');
+$('#nums').innerHTML = N.map(n=>`<div class="num rv${n.todo?' todo':''}"><span class="v" data-v="${n.v??''}" data-pre="${n.pre||''}" data-post="${n.post||''}"${n.raw?' data-raw="1"':''}>${n.todo?'TBA':(n.pre||'')+(n.raw?n.v:fmt(n.v))+(n.post||'')}</span><span class="k">${esc(n.k)}</span><span class="s">${esc(n.s)}</span></div>`).join('');
 
 /* rays around send button */
 $('#send .rays').innerHTML = Array.from({length:16},(_,i)=>{const a=i/16*Math.PI*2,r1=58+(i%2)*8,r2=r1+22+(i%3)*8;return `<line x1="${(Math.cos(a)*r1).toFixed(1)}" y1="${(Math.sin(a)*r1*.62).toFixed(1)}" x2="${(Math.cos(a)*r2).toFixed(1)}" y2="${(Math.sin(a)*r2*.62).toFixed(1)}"/>`}).join('');
@@ -585,7 +585,7 @@ const io = new IntersectionObserver(es=>es.forEach(e=>{
   if(!e.isIntersecting) return;
   e.target.classList.add('in'); io.unobserve(e.target); if(e.target.classList.contains('row')) setTimeout(()=>e.target.classList.add('done'),1600);
   e.target.querySelectorAll?.('.v[data-v]').forEach(el=>{
-    const to=+el.dataset.v; if(!el.dataset.v) return;
+    const to=+el.dataset.v; if(!el.dataset.v||el.dataset.raw) return;
     const pre=el.dataset.pre, t0=performance.now(), d=reduce?1:1600;
     const step=t=>{const k=Math.min(1,(t-t0)/d), e2=1-Math.pow(1-k,4); el.textContent=pre+fmt(Math.round(to*e2))+(k>=1?el.dataset.post:''); if(k<1) requestAnimationFrame(step)};
     requestAnimationFrame(step);
