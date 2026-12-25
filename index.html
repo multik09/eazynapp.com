@@ -4,7 +4,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Eazy N App: apps and games from London</title>
-<meta name="claude:search" content="One-page website for EAZY N APP LTD, a London company that makes mobile apps and games: Eazy Video, Eazy Planner, Eazy Shorts and the Telegram game Fishing Fish. Visitors watch an animated logo intro, browse expandable app cards with screenshots and app pages, see real install numbers, find company details and write to the company through a contact form. Black-and-white minimal design with a single blue gradient and diagonal motion graphics.">
 <meta name="description" content="EAZY N APP LTD is a London company that makes mobile apps and games: Eazy Video, Eazy Planner, Eazy Shorts and Fishing Fish.">
 <meta property="og:title" content="Eazy N App: apps and games from London">
 <meta property="og:description" content="A London company that makes mobile apps and games.">
@@ -12,6 +11,10 @@
 <link rel="canonical" href="https://eazynapp.com/">
 <meta property="og:url" content="https://eazynapp.com/">
 <meta name="theme-color" content="#0A0A0B">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","@id":"https://eazynapp.com/#organization","name":"Eazy N App","legalName":"EAZY N APP LTD","url":"https://eazynapp.com/","email":"ceo@eazynapp.com","telephone":"+44 7460 310814","foundingDate":"2025-07-18","identifier":{"@type":"PropertyValue","propertyID":"UK Companies House number","value":"16592788"},"address":{"@type":"PostalAddress","streetAddress":"128 City Road","addressLocality":"London","postalCode":"EC1V 2NX","addressCountry":"GB"},"founder":{"@type":"Person","name":"Maksym Bondarenko","jobTitle":"Founder and CEO","sameAs":"https://www.linkedin.com/in/maksym-bondarenko-a95893177/"},"sameAs":["https://www.linkedin.com/in/maksym-bondarenko-a95893177/","https://eazyvideo.app/","https://apps.apple.com/us/app/eazy-video-auto-video-editor/id6770024601","https://apps.apple.com/us/app/eazy-planner-app-idea-to-plan/id6775033272"]}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -188,6 +191,8 @@ footer .co b{color:#fff}
 .who .l h3{font-size:clamp(32px,4vw,52px)}
 .who .l .g{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
 .who .l p{margin-top:20px;color:var(--mute)}
+.who .l p b{color:var(--ink);font-weight:600}
+.who .l .li-link a{color:var(--ink);font-weight:600;text-decoration:none;border-bottom:2px solid var(--a1)}
 .who ul{grid-column:7/-1;list-style:none;margin:0;padding:0;display:grid}
 .who li{display:grid;grid-template-columns:120px minmax(0,1fr);gap:var(--gap);padding-block:20px;border-bottom:1px solid var(--line)}
 .who li:first-child{padding-top:0}
@@ -294,12 +299,13 @@ footer .grid{align-items:start}
 footer .fl{grid-column:1/6;display:flex;gap:20px;align-items:center}
 footer .fl svg{width:72px;height:72px;flex:none}
 footer .fl p{color:var(--mute-d);font-size:15px}
-footer .fr{grid-column:8/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--gap);font-size:15px}
+footer .fr{grid-column:7/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--gap);font-size:15px}
 footer .fr b{display:block;margin-bottom:10px}
 footer .fr a{display:block;color:var(--mute-d);text-decoration:none;padding-block:4px;transition:color .3s}
 footer .fr a:hover{color:#fff}
 footer .bot{grid-column:1/-1;margin-top:64px;padding-top:24px;border-top:1px solid var(--night-line);color:var(--mute-d);font-size:13px;display:flex;justify-content:space-between;gap:var(--gap);flex-wrap:wrap}
 @media(max-width:900px){footer .fl,footer .fr{grid-column:1/-1}footer .fr{margin-top:32px}}
+@media(max-width:520px){footer .fr{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
 .ph-hole{color:var(--mute-d);border-bottom:1px dashed currentColor}
 
@@ -307,6 +313,7 @@ footer .bot{grid-column:1/-1;margin-top:64px;padding-top:24px;border-top:1px sol
 </style>
 </head>
 <body class="lock">
+<noscript><style>#intro{display:none}body.lock{overflow:auto}.logo,.rv{opacity:1}.rv{transform:none}</style></noscript>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs>
@@ -356,17 +363,23 @@ footer .bot{grid-column:1/-1;margin-top:64px;padding-top:24px;border-top:1px sol
     <div class="wrap grid">
       <div class="head rv"><h2>Our apps and games</h2><p>Everything here is ours, built and run by our team. <span class="mouse">Hover a card to look inside, click to see more.</span><span class="touch">Tap a card to see more.</span></p></div>
       <div class="rows" id="rows"></div>
+      <noscript><ul style="grid-column:1/-1;color:#fff;line-height:2">
+        <li><a href="https://apps.apple.com/us/app/eazy-video-auto-video-editor/id6770024601">Eazy Video</a>: auto video editor for Reels, TikTok and Shorts (iOS, live on the App Store).</li>
+        <li>Eazy Shorts: one photo in, a video of you in a viral trend out (iOS, coming soon).</li>
+        <li><a href="https://apps.apple.com/us/app/eazy-planner-app-idea-to-plan/id6775033272">Eazy Planner</a>: from app idea to launch plan, one task a day (iOS, live on the App Store).</li>
+        <li><a href="https://t.me/FishingFishMax_Bot">Fishing Fish</a>: fishing and village-building game in Telegram.</li>
+      </ul></noscript>
     </div>
   </section>
 
   <section class="sec" id="about">
     <div class="wrap grid">
-      <div class="head rv"><h2>What we do</h2><p>We design, build and run our own products, from the first idea to the store and beyond. Click any block for details.</p></div>
+      <div class="head rv"><h2>How we build our products</h2><p>We are a product company: we build and run only our own apps and games, from the first idea to the store and beyond. This is what goes into each of them. Click any block for details.</p></div>
       <div class="svc" id="svc"></div>
       <div class="who rv">
         <div class="l">
-          <h3>14 years in IT. <span class="g">6 in game dev.</span></h3>
-          <p>The company is run by a producer who has built B2C games and apps from scratch and owned the numbers that matter: first session, retention and monetization.</p>
+          <h3>15 years in IT. <span class="g">6 in game dev.</span></h3>
+          <p>Eazy N App is run by its founder and CEO, <b>Maksym Bondarenko</b>, a producer who has built B2C games and apps from scratch and owned the numbers that matter: first session, retention and monetization.</p><p class="li-link"><a href="https://www.linkedin.com/in/maksym-bondarenko-a95893177/" target="_blank" rel="noopener">Maksym on LinkedIn</a></p>
         </div>
         <ul id="who"></ul>
       </div>
@@ -377,7 +390,7 @@ footer .bot{grid-column:1/-1;margin-top:64px;padding-top:24px;border-top:1px sol
     <div class="wrap grid">
       <div class="head rv"><h2>Real numbers, no fluff</h2><p>Counted from our store and analytics data, nothing rounded up.</p></div>
       <div class="nums" id="nums"></div>
-      <p class="note">Eazy Video installs as of 21 December 2026, Eazy Planner installs as of 16 December 2026.</p>
+      <p class="note">Eazy Video installs as of 21 December 2026.</p>
     </div>
   </section>
 
@@ -421,6 +434,7 @@ footer .bot{grid-column:1/-1;margin-top:64px;padding-top:24px;border-top:1px sol
     <div class="fr">
       <div><b>Company</b><a href="#work">Apps</a><a href="#about">About</a><a href="#numbers">Numbers</a></div>
       <div><b>Contact</b><a href="mailto:ceo@eazynapp.com">ceo@eazynapp.com</a><a href="tel:+447460310814">+44 7460 310814</a><a href="#contact">Write to us</a></div>
+      <div><b>Legal</b><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of use</a><a href="https://www.linkedin.com/in/maksym-bondarenko-a95893177/" target="_blank" rel="noopener">Founder on LinkedIn</a></div>
     </div>
     <div class="bot"><span>© 2026 EAZY N APP LTD. Company number 16592788. Registered office: 128 City Road, London EC1V 2NX, United Kingdom.</span><span>eazynapp.com</span></div>
   </div>
@@ -443,6 +457,7 @@ const preload = () => { const all=[]; const walk=o=>{for(const k in o){const v=o
 const $ = s => document.querySelector(s);
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const fmt = n => n.toLocaleString('en-US');
 
 /* ---------- logo (vector redraw of EAZY / NAPP square) ---------- */
 const G = {
@@ -526,27 +541,27 @@ const P = [
 ];
 
 const S = [
-  {t:'Product and game design', d:'Concept, core loop, economy and the first session that hooks.', i:'spark', more:['Concept and positioning','Core loop and progression','Economy, payout, battle and rating formulas','First-session and onboarding design']},
+  {t:'Product and game design', d:'Concept, core loop, economy and the first session that hooks, for every app we ship.', i:'spark', more:['Concept and positioning','Core loop and progression','Economy, payout, battle and rating formulas','First-session and onboarding design']},
   {t:'Retention and monetization', d:'Subscriptions, in-app purchases and the numbers behind them.', i:'check', more:['Paywalls and pricing','Subscription and IAP setup','Retention funnels and analytics','A/B tests on what actually moves revenue']},
-  {t:'Native iOS and Unity', d:'Fast native apps and full 3D games, client and server.', i:'play', more:['Native iPhone apps in Swift','Unity games for iOS and Android','Own game servers and backend','App Store and Google Play release']},
+  {t:'Native iOS and Unity', d:'Our apps are native iPhone apps, our games run on Unity, client and server.', i:'play', more:['Native iPhone apps in Swift','Unity games for iOS and Android','Own game servers and backend','App Store and Google Play release']},
   {t:'AI features', d:'AI that does real work inside the product, not a chat bolted on.', i:'spark', more:['AI-driven video editing','Generative photo-to-video','AI coaching and planning','Cost per generation kept under control']},
   {t:'Telegram mini apps', d:'Games and tools that open right inside a chat.', i:'fish', more:['Mini app games','Stars payments','Viral loops inside Telegram']},
-  {t:'Launch and growth', d:'Store pages, ads and the first thousand users.', i:'sword', more:['Store listing and creatives','Paid traffic on Meta and TikTok','Short-form video content','Weekly metrics and next steps']}
+  {t:'Launch and growth', d:'How we launch our own apps: store pages, ads and the first thousand users.', i:'sword', more:['Store listing and creatives','Paid traffic on Meta and TikTok','Short-form video content','Weekly metrics and next steps']}
 ];
 
 const WHO = [
   ['Games','Built three games from scratch: the MMORPG World of the Abyss, the 4X strategy Poomb and an RTS under NDA.'],
   ['Telegram','Shipped the Telegram games Poomb and Fishing Fish.'],
-  ['Team','Managed a team of 25 people end to end.'],
+  ['Team','Managed 25 people directly and studio teams of up to 63.'],
   ['Math','Set the tasks for game mathematicians: payout, battle and rating formulas.'],
   ['Focus','Owned first session, retention and monetization on B2C products.']
 ];
 
 const N = [
-  {v:2575, k:'Eazy Video installs', s:'Since launch on 27 Sep 2026'},
-  {v:66, k:'Eazy Planner installs', s:'Since launch on 22 Nov 2026'},
+  {v:2575, k:'Eazy Video installs', s:'Since public launch on 27 Sep 2026'},
+  {v:2025, raw:1, k:'Founded in London', s:'EAZY N APP LTD, company no. 16592788'},
   {v:4, k:'Apps and games', s:'2 on the App Store, 1 coming soon, 1 in Telegram'},
-  {v:14, k:'Years in IT', s:'6 of them in game dev'}
+  {v:15, k:'Years in IT', s:'6 of them in game dev'}
 ];
 
 /* ---------- render ---------- */
@@ -560,18 +575,17 @@ $('#rows').innerHTML = [P.slice(0,2),P.slice(2)].map(r=>`<div class="row rv">${r
 
 $('#svc').innerHTML = S.map((s,i)=>`<button class="sv rv" type="button" data-i="${i}"><span class="n">${ICON[s.i]}</span><span class="plus"><svg width="12" height="12" viewBox="0 0 12 12"><path d="M6 1v10M1 6h10" stroke="currentColor" stroke-width="2"/></svg></span><h3>${esc(s.t)}</h3><p>${esc(s.d)}</p></button>`).join('');
 $('#who').innerHTML = WHO.map(([b,t])=>`<li><b>${esc(b)}</b><span>${esc(t)}</span></li>`).join('');
-$('#nums').innerHTML = N.map(n=>`<div class="num rv${n.todo?' todo':''}"><span class="v" data-v="${n.v??''}" data-pre="${n.pre||''}" data-post="${n.post||''}">${n.todo?'TBA':(n.pre||'')+'0'}</span><span class="k">${esc(n.k)}</span><span class="s">${esc(n.s)}</span></div>`).join('');
+$('#nums').innerHTML = N.map(n=>`<div class="num rv${n.todo?' todo':''}"><span class="v" data-v="${n.v??''}" data-pre="${n.pre||''}" data-post="${n.post||''}"${n.raw?' data-raw="1"':''}>${n.todo?'TBA':(n.pre||'')+(n.raw?n.v:fmt(n.v))+(n.post||'')}</span><span class="k">${esc(n.k)}</span><span class="s">${esc(n.s)}</span></div>`).join('');
 
 /* rays around send button */
 $('#send .rays').innerHTML = Array.from({length:16},(_,i)=>{const a=i/16*Math.PI*2,r1=58+(i%2)*8,r2=r1+22+(i%3)*8;return `<line x1="${(Math.cos(a)*r1).toFixed(1)}" y1="${(Math.sin(a)*r1*.62).toFixed(1)}" x2="${(Math.cos(a)*r2).toFixed(1)}" y2="${(Math.sin(a)*r2*.62).toFixed(1)}"/>`}).join('');
 
 /* ---------- reveal + count-up ---------- */
-const fmt = n => n.toLocaleString('en-US');
 const io = new IntersectionObserver(es=>es.forEach(e=>{
   if(!e.isIntersecting) return;
   e.target.classList.add('in'); io.unobserve(e.target); if(e.target.classList.contains('row')) setTimeout(()=>e.target.classList.add('done'),1600);
   e.target.querySelectorAll?.('.v[data-v]').forEach(el=>{
-    const to=+el.dataset.v; if(!el.dataset.v) return;
+    const to=+el.dataset.v; if(!el.dataset.v||el.dataset.raw) return;
     const pre=el.dataset.pre, t0=performance.now(), d=reduce?1:1600;
     const step=t=>{const k=Math.min(1,(t-t0)/d), e2=1-Math.pow(1-k,4); el.textContent=pre+fmt(Math.round(to*e2))+(k>=1?el.dataset.post:''); if(k<1) requestAnimationFrame(step)};
     requestAnimationFrame(step);
@@ -626,7 +640,7 @@ document.addEventListener('click',e=>{
   const c=e.target.closest('.card');
   if(c){ const p=P.find(q=>q.id===c.dataset.id); openPop(casePage(p), e.clientX||innerWidth/2, e.clientY||innerHeight/2, '', p.id); return; }
   const s=e.target.closest('.sv');
-  if(s){ const v=S[+s.dataset.i]; openPop(`<span class="n" style="display:grid;place-items:center;width:56px;height:56px;border-radius:16px;background:var(--ink)">${ICON[v.i]}</span><h3>${esc(v.t)}</h3><p>${esc(v.d)}</p><ul>${v.more.map(m=>`<li>${esc(m)}</li>`).join('')}</ul><div class="cta"><a class="btn" href="#contact" data-close>Contact us ${arrow}</a></div>`, e.clientX||innerWidth/2, e.clientY||innerHeight/2, 'card-pop'); return; }
+  if(s){ const v=S[+s.dataset.i]; openPop(`<span class="n" style="display:grid;place-items:center;width:56px;height:56px;border-radius:16px;background:var(--ink)">${ICON[v.i]}</span><h3>${esc(v.t)}</h3><p>${esc(v.d)}</p><ul>${v.more.map(m=>`<li>${esc(m)}</li>`).join('')}</ul><div class="cta"><a class="btn" href="#work" data-close>See our apps ${arrow}</a></div>`, e.clientX||innerWidth/2, e.clientY||innerHeight/2, 'card-pop'); return; }
   const cl=e.target.closest('[data-close]');
   if(cl){ closePop(); }
 });
@@ -682,13 +696,14 @@ function heroIn(){
 }
 function endIntro(){ intro.remove(); heroIn(); }
 const wantsCase = P.find(q=>'#'+q.id===location.hash);
-if(!window.gsap || reduce || wantsCase){
+let seen=false; try{ seen=sessionStorage.getItem('ena-intro')==='1'; sessionStorage.setItem('ena-intro','1'); }catch(e){}
+if(!window.gsap || reduce || wantsCase || seen || navigator.webdriver){
   endIntro();
   if(wantsCase) openPop(casePage(wantsCase),innerWidth/2,innerHeight/2,'',wantsCase.id);
 }else{
   const R=(a,b)=>a+Math.random()*(b-a);
   const L=big.querySelectorAll('.L');
-  const tl=gsap.timeline({defaults:{ease:'power3.inOut'}});
+  const tl=gsap.timeline({defaults:{ease:'power3.inOut'}}).timeScale(1.6);
   $('#skip').onclick=()=>{tl.kill(); endIntro();};
   tl.from(big,{x:()=>innerWidth*.45,y:()=>innerHeight*.45,rotation:-24,scale:.4,opacity:0,duration:1.1,transformOrigin:'50% 50%'})
     .from(L,{x:()=>R(-260,260),y:()=>R(-260,260),rotation:()=>R(-180,180),opacity:0,duration:.9,ease:'power3.out',stagger:.05},'-=.55')
@@ -698,13 +713,12 @@ if(!window.gsap || reduce || wantsCase){
     .add(()=>{
       const a=big.getBoundingClientRect(), b=navLogo.getBoundingClientRect();
       gsap.set(big,{transformOrigin:'0 0'});
-      gsap.to(big,{x:'+='+(b.left-a.left),y:'+='+(b.top-a.top),scale:b.width/a.width,duration:1,ease:'power3.inOut',onComplete:endIntro});
-      gsap.to(intro,{backgroundColor:'rgba(255,255,255,0)',duration:.9,ease:'power2.inOut'});
+      gsap.to(big,{x:'+='+(b.left-a.left),y:'+='+(b.top-a.top),scale:b.width/a.width,duration:.6,ease:'power3.inOut',onComplete:endIntro});
+      gsap.to(intro,{backgroundColor:'rgba(255,255,255,0)',duration:.55,ease:'power2.inOut'});
       gsap.to('#skip',{opacity:0,duration:.3});
     },'+=.25');
 }
 }
 </script>
-<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
 </body>
 </html>
