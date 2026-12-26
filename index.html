@@ -13,7 +13,7 @@
 <meta name="theme-color" content="#0A0A0B">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Organization","@id":"https://eazynapp.com/#organization","name":"Eazy N App","legalName":"EAZY N APP LTD","url":"https://eazynapp.com/","email":"ceo@eazynapp.com","telephone":"+44 7460 310814","foundingDate":"2025-07-18","identifier":{"@type":"PropertyValue","propertyID":"UK Companies House number","value":"16592788"},"address":{"@type":"PostalAddress","streetAddress":"128 City Road","addressLocality":"London","postalCode":"EC1V 2NX","addressCountry":"GB"},"founder":{"@type":"Person","name":"Maksym Bondarenko","jobTitle":"Founder and CEO","sameAs":"https://www.linkedin.com/in/maksym-bondarenko-a95893177/"},"sameAs":["https://www.linkedin.com/in/maksym-bondarenko-a95893177/","https://eazyvideo.app/","https://apps.apple.com/us/app/eazy-video-auto-video-editor/id6770024601","https://apps.apple.com/us/app/eazy-planner-app-idea-to-plan/id6775033272"]}
+{"@context":"https://schema.org","@type":"Organization","@id":"https://eazynapp.com/#organization","name":"Eazy N App","legalName":"EAZY N APP LTD","url":"https://eazynapp.com/","email":"max@eazynapp.com","telephone":"+44 7460 310814","foundingDate":"2025-07-18","identifier":{"@type":"PropertyValue","propertyID":"UK Companies House number","value":"16592788"},"address":{"@type":"PostalAddress","streetAddress":"128 City Road","addressLocality":"London","postalCode":"EC1V 2NX","addressCountry":"GB"},"founder":{"@type":"Person","name":"Maksym Bondarenko","jobTitle":"Founder and CEO","sameAs":"https://www.linkedin.com/in/maksym-bondarenko-a95893177/"},"sameAs":["https://www.linkedin.com/in/maksym-bondarenko-a95893177/","https://eazyvideo.app/","https://apps.apple.com/us/app/eazy-video-auto-video-editor/id6770024601","https://apps.apple.com/us/app/eazy-planner-app-idea-to-plan/id6775033272"]}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -400,7 +400,7 @@ footer .bot{grid-column:1/-1;margin-top:64px;padding-top:24px;border-top:1px sol
         <div class="side rv">
           <h2>Get in touch.</h2>
           <p>Questions about our apps, partnerships or press: write to us and we'll get back to you.</p>
-          <div class="ct"><div><span>Email</span><br><a href="mailto:ceo@eazynapp.com">ceo@eazynapp.com</a></div><div><span>Phone</span><br><a href="tel:+447460310814">+44 7460 310814</a></div></div>
+          <div class="ct"><div><span>Email</span><br><a href="mailto:max@eazynapp.com">max@eazynapp.com</a></div><div><span>Phone</span><br><a href="tel:+447460310814">+44 7460 310814</a></div></div>
           <p class="co"><b>EAZY N APP LTD</b><br>Company number 16592788<br>128 City Road, London EC1V 2NX<br>United Kingdom</p>
         </div>
         <form id="f" class="rv" novalidate>
@@ -420,7 +420,7 @@ footer .bot{grid-column:1/-1;margin-top:64px;padding-top:24px;border-top:1px sol
               <svg class="rays" viewBox="-130 -130 260 260" aria-hidden="true"></svg>
               <button class="btn" type="submit" id="sendBtn"><span class="bar"></span><span class="lbl">Send message</span> <span class="pl"><svg viewBox="0 0 24 24" fill="none"><path d="M21 3 3 10.5l7 2.5M21 3l-7.5 18-3.5-8M21 3 10 13" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span></button>
             </div>
-            <p class="demo">Sending opens your email app with the message ready to go to ceo@eazynapp.com.</p>
+            <p class="demo">Sending opens your email app with the message ready to go to max@eazynapp.com.</p>
           </div>
         </form>
       </div>
@@ -433,7 +433,7 @@ footer .bot{grid-column:1/-1;margin-top:64px;padding-top:24px;border-top:1px sol
     <div class="fl"><span id="footlogo"></span><p>Our own apps and games,<br>from first idea to the App Store.</p></div>
     <div class="fr">
       <div><b>Company</b><a href="#work">Apps</a><a href="#about">About</a><a href="#numbers">Numbers</a></div>
-      <div><b>Contact</b><a href="mailto:ceo@eazynapp.com">ceo@eazynapp.com</a><a href="tel:+447460310814">+44 7460 310814</a><a href="#contact">Write to us</a></div>
+      <div><b>Contact</b><a href="mailto:max@eazynapp.com">max@eazynapp.com</a><a href="tel:+447460310814">+44 7460 310814</a><a href="#contact">Write to us</a></div>
       <div><b>Legal</b><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of use</a><a href="https://www.linkedin.com/in/maksym-bondarenko-a95893177/" target="_blank" rel="noopener">Founder on LinkedIn</a></div>
     </div>
     <div class="bot"><span>© 2026 EAZY N APP LTD. Company number 16592788. Registered office: 128 City Road, London EC1V 2NX, United Kingdom.</span><span>eazynapp.com</span></div>
@@ -674,10 +674,10 @@ $('#f').addEventListener('submit',e=>{
   btn.classList.add('busy'); btn.querySelector('.lbl').textContent='Opening mail';
   const subj='Message from eazynapp.com'+(kinds.length?': '+kinds.join(', '):'');
   const bodyTxt=idea+'\n\n'+name+'\n'+ct;
-  const href='mailto:ceo@eazynapp.com?subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent(bodyTxt);
+  const href='mailto:max@eazynapp.com?subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent(bodyTxt);
   setTimeout(()=>{ btn.classList.remove('busy'); btn.querySelector('.lbl').textContent='Send message';
   location.href=href;
-  openPop(`<svg width="56" height="56" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="12" fill="url(#rg)"/><path d="M7 12.5l3.2 3.2L17 9" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Almost there, ${esc(name)}.</h3><p>Your email app should open with the message ready. Press send there, and it reaches us at ceo@eazynapp.com.</p><div class="cta"><a class="btn" href="${href}">Open email again</a><button class="btn ghost" type="button" data-close>Close</button></div>`, r.left+r.width/2, r.top+r.height/2, 'card-pop');
+  openPop(`<svg width="56" height="56" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="12" fill="url(#rg)"/><path d="M7 12.5l3.2 3.2L17 9" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Almost there, ${esc(name)}.</h3><p>Your email app should open with the message ready. Press send there, and it reaches us at max@eazynapp.com.</p><div class="cta"><a class="btn" href="${href}">Open email again</a><button class="btn ghost" type="button" data-close>Close</button></div>`, r.left+r.width/2, r.top+r.height/2, 'card-pop');
   }, reduce?0:900);
 });
 
